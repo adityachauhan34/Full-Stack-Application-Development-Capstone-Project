@@ -1,4 +1,4 @@
-# Full Stack Application Development Capstone Project
+# Full Stack Project
 A calculator that calculates simple interest given principal, annual rate of interest and time period in years.
 Input:
    p, principal amount
